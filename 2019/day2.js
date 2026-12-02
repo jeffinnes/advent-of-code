@@ -1,8 +1,9 @@
 // TODO: Fails to load under ESM — processIntCode is declared twice (Part 1 and Part 2), which is a
 // SyntaxError in a module. processedIntCode is also never declared (ReferenceError in strict mode).
 import fs from 'fs';
+import path from 'path';
 
-let input = fs.readFileSync('./2019/inputs/day2-input.txt').toString().split(',');
+let input = fs.readFileSync(path.join(import.meta.dirname, 'inputs', 'day2-input.txt')).toString().split(',');
 //let input = [1,9,10,3,2,3,11,0,99,30,40,50];
 
 for (const key in input) {

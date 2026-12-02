@@ -1,6 +1,7 @@
 import fs from 'fs';
+import path from 'path';
 const modules = fs
-  .readFileSync('./2019/inputs/day1-input.txt')
+  .readFileSync(path.join(import.meta.dirname, 'inputs', 'day1-input.txt'))
   .toString()
   .split('\n');
 

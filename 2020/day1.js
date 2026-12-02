@@ -1,6 +1,7 @@
 import fs from 'fs';
+import path from 'path';
 
-const expenseReportPath = './2020/inputs/day1-input.txt';
+const expenseReportPath = path.join(import.meta.dirname, 'inputs', 'day1-input.txt');
 
 const expenseReportArray = fs.readFileSync(expenseReportPath, 'utf8').split('\n').map((stringOfNumber) => {
   const parsedNum = parseInt(stringOfNumber, 10);

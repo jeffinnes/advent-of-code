@@ -1,6 +1,7 @@
 import fs from 'fs';
+import path from 'path';
 
-const passwordListPath = './2020/inputs/day2-input.txt';
+const passwordListPath = path.join(import.meta.dirname, 'inputs', 'day2-input.txt');
 const arrayOfPasswordObjects = fs.readFileSync(passwordListPath, 'utf8').split('\n').map((passwordLine) => {
   const lineAsArray = passwordLine.split(' ');
   const passwordRuleMinMax = lineAsArray[0].split('-');

@@ -1,7 +1,8 @@
 import fs from 'fs';
+import path from 'path';
 
 // Read in the file contents
-const sideBySideLists: String = fs.readFileSync('./2024/inputs/day1-input.txt', 'utf8');
+const sideBySideLists: String = fs.readFileSync(path.join(import.meta.dirname, 'inputs', 'day1-input.txt'), 'utf8');
 
 const leftList: Array<number> = [];
 const rightList: Array<number> = [];

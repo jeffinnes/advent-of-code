@@ -1,6 +1,7 @@
 import fs from 'fs';
+import path from 'path';
 
-const daySixInput = './2020/inputs/day6-input.txt';
+const daySixInput = path.join(import.meta.dirname, 'inputs', 'day6-input.txt');
 const recordSplitRegex = new RegExp('(\\n)| ', 'g');
 const customsGroupAnswers = fs.readFileSync(daySixInput, 'utf8').split('\n\n');
 

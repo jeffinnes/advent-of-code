@@ -1,7 +1,8 @@
 import fs from 'fs';
+import path from 'path';
 
 // Read in the file contents
-const computerMemory: String = fs.readFileSync('./2024/inputs/day3-input.txt', 'utf8');
+const computerMemory: String = fs.readFileSync(path.join(import.meta.dirname, 'inputs', 'day3-input.txt'), 'utf8');
 
 // Part 1
 

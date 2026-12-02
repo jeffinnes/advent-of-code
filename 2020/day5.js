@@ -1,6 +1,7 @@
 import fs from 'fs';
+import path from 'path';
 
-const dayFiveInput = './2020/inputs/day5-input.txt';
+const dayFiveInput = path.join(import.meta.dirname, 'inputs', 'day5-input.txt');
 const arrayOfSeats = fs.readFileSync(dayFiveInput, 'utf8').split('\n');
 let sanityCheckSeatNum = 0;
 let rowsArray = [];

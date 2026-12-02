@@ -1,6 +1,7 @@
 import fs from 'fs';
+import path from 'path';
 
-const dayFourInput = './2020/inputs/day4-input.txt';
+const dayFourInput = path.join(import.meta.dirname, 'inputs', 'day4-input.txt');
 const passportRecordSplitRegex = new RegExp('(\\n)| ', 'g');
 const passportBatch = fs.readFileSync(dayFourInput, 'utf8').split('\n\n');
 

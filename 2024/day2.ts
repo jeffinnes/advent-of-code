@@ -1,7 +1,8 @@
 import fs from 'fs';
+import path from 'path';
 
 // Read in the file contents
-const rawReports: String = fs.readFileSync('./2024/inputs/day2-input.txt', 'utf8');
+const rawReports: String = fs.readFileSync(path.join(import.meta.dirname, 'inputs', 'day2-input.txt'), 'utf8');
 /* const rawReports: String = `7 6 4 2 1
 1 2 7 8 9
 9 7 6 2 1

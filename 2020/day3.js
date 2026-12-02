@@ -1,6 +1,7 @@
 import fs from 'fs';
+import path from 'path';
 
-const dayThreeInput = './2020/inputs/day3-input.txt';
+const dayThreeInput = path.join(import.meta.dirname, 'inputs', 'day3-input.txt');
 const map = fs.readFileSync(dayThreeInput, 'utf8').split('\n');
 
 function countTheTrees(mapArray, xStep, yStep) {

@@ -1,6 +1,7 @@
 import fs from 'fs';
+import path from 'path';
 
-let input = fs.readFileSync('./2019/inputs/day3-input.txt').toString().split('\n');
+let input = fs.readFileSync(path.join(import.meta.dirname, 'inputs', 'day3-input.txt')).toString().split('\n');
 
 let info = {
   wires: {

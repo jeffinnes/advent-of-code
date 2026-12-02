@@ -128,3 +128,6 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# Advent of Code puzzle inputs (the puzzle author asks that these not be published)
+*/inputs/
